@@ -1,5 +1,7 @@
 """coursepilot sync — pull latest repo content and detect new files."""
 
+from __future__ import annotations
+
 import subprocess
 from datetime import datetime
 

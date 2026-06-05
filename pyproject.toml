@@ -3,7 +3,7 @@ name = "coursepilot"
 version = "0.1.0"
 description = "A CLI tool that automates course management — repo syncing, grade tracking, study note organization, and deadline reminders."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.8"
 dependencies = [
     "click>=8.1",
     "rich>=13.0",
